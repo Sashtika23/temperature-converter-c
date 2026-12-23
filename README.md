@@ -1,8 +1,8 @@
-#Temperature Converter (Celsius - Fahrenheit)
+# Temperature Converter (Celsius - Fahrenheit)
 
 Menu-driven C program that converts temperatures both ways, shows the condition (Freezing to Very hot) and rejects invalid input.
 
-##Compile and run
+## Compile and run
 gcc temperature_converter.c -o converter
 ./converter          (Windows: converter.exe)
 
